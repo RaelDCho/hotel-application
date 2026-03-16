@@ -1,0 +1,66 @@
+﻿@page
+@model Hotel19706779.Pages.Bookings.BookARoomModel
+@{
+    ViewData["Title"] = "Book A Room";
+}
+
+<h1>Create</h1>
+
+<h4>Booking</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <label asp-for="BookRoomInput.roomID" class="control-label"></label>
+                <input asp-for="BookRoomInput.roomID" class="form-control" />
+                <span asp-validation-for="BookRoomInput.roomID" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="BookRoomInput.inDate" class="control-label"></label>
+                <input asp-for="BookRoomInput.inDate" class="form-control" />
+                <span asp-validation-for="BookRoomInput.inDate" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="BookRoomInput.outDate" class="control-label"></label>
+                <input asp-for="BookRoomInput.outDate" class="form-control" />
+                <span asp-validation-for="BookRoomInput.outDate" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Create Booking" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<!--Check if the room even exists -->
+@if ((string)ViewData["NoRoom"] != "True")
+{
+    if (ViewData["SuccessDB"] != null) // This if statement to stop msg from appearing if no data entered
+    {
+        if ((string)ViewData["SuccessDB"] == "Success")
+        {
+            <hr>
+            <p>
+                Successfully booked
+                <strong>
+                    RoomID: @ViewData["RoomID"]
+                    Level: @ViewData["Level"]
+                    Checkin Date: @ViewData["CheckIn"]
+                    Checkout Date: @ViewData["CheckOut"]
+                    Total Cost: @ViewData["Cost"]
+                </strong>
+            </p>
+        }
+        else
+        {
+            <hr />
+            <h4>Unable to make booking. There are no rooms available with those options.</h4>
+        }
+    }
+}
+else if ((string)ViewData["NoRoom"] == "True")
+{
+    <h4>Room is unavailible. Try another ID.</h4>
+}

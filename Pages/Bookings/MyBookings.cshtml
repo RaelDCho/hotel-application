@@ -1,0 +1,17 @@
+﻿@page
+@model Hotel19706779.Pages.Bookings.MyBookingsModel
+@using Microsoft.AspNetCore.Identity
+@inject UserManager<IdentityUser> UserManager
+
+@{
+    ViewData["Title"] = "My Bookings";
+    Layout = "~/Pages/Shared/_Layout.cshtml";
+}
+
+<h2>My Bookings</h2>
+
+
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

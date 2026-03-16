@@ -1,0 +1,125 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home page";
+}
+
+<div class="text-center">
+    <h1 class="display-4"><strong>Welcome to GOMA Hotels</strong></h1>
+</div>
+
+<style>
+    img {
+        width: 100%;
+        height: auto;
+    }
+</style>
+
+<div id="magazineCarousel" class="carousel" data-ride="carousel" data-interval="3000">
+    <!--Indicators-->
+    <ul class="carousel-indicators">
+        <li data-target="#magazineCarousel" data-slide-to="0" class="active"></li>
+        <li data-target="#magazineCarousel" data-slide-to="1"></li>
+        <li data-target="#magazineCarousel" data-slide-to="2"></li>
+        <li data-target="#magazineCarousel" data-slide-to="3"></li>
+        <li data-target="#magazineCarousel" data-slide-to="4"></li>
+        <li data-target="#magazineCarousel" data-slide-to="5"></li>
+        <li data-target="#magazineCarousel" data-slide-to="6"></li>
+        <li data-target="#magazineCarousel" data-slide-to="7"></li>
+    </ul>
+
+    <!--Images-->
+    <div class="carousel-inner">
+        <div class="carousel-item active">
+            <img src="~/images/dining.png" alt="Dining" />
+            <div class="carousel-caption">
+                <h3>
+                    DINE AT OUR PREMIUM RESTRUANT!!!
+                </h3>
+            </div>
+        </div>
+        <div class="carousel-item">
+            <img src="~/images/hotel.png" alt="Hotel" />
+            <div class="carousel-caption">
+                <h3>
+                    CHECK OUT THE AMAZING HOTEL VIEW!
+                </h3>
+            </div>
+        </div>
+        <div class="carousel-item">
+            <img src="~/images/rooms.png" alt="Rooms'" />
+            <div class="carousel-caption">
+                <h3>
+                    PREMIUM ROOMS FOR ONLY $99.99 A NIGHT
+                </h3>
+            </div>
+        </div>
+        <div class="carousel-item">
+            <img src="~/images/staff.png" alt="Staff" />
+            <div class="carousel-caption">
+                <h3>
+                    CHECK OUT OUR FRIENDLY STAFF!!! XD
+                </h3>
+            </div>
+        </div>
+        <div class="carousel-item">
+            <img src="~/images/sights.png" alt="Views" />
+            <div class="carousel-caption">
+                <h3>
+                    AMAZING VIEWS ENSURES FUN FOR THE WHOLE FAMILY!!!
+                </h3>
+            </div>
+        </div>
+        <div class="carousel-item">
+            <img src="~/images/activities.png" alt="Activites" />
+            <div class="carousel-caption">
+                <h3>
+                    FUN ACTIVITIES NEAR OUR AREA, ONLY FOR $2.99!!!
+                </h3>
+            </div>
+        </div>
+        <div class="carousel-item">
+            <img src="~/images/refreshing.png" alt="Corona" />
+            <div class="carousel-caption">
+                <h3>
+                    CORONA IS NO GOOD!!!
+                </h3>
+            </div>
+        </div>
+        <div class="carousel-item">
+            <img src="~/images/fun.png" alt="Gaming" />
+            <div class="carousel-caption">
+                <h3>
+                    WITH ONE SECRET TIP HE'S AMAZING AT COD! PRO GAMERS HATE HIM!!!
+                </h3>
+            </div>
+        </div>
+    </div>
+
+    <!--Buttons-->
+    <a class="carousel-control-prev" href="#magazineCarousel" data-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </a>
+    <a class="carousel-control-next" href="#magazineCarousel" data-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </a>
+</div>
+
+<br>
+
+<div class="row">
+    <div class="col-md-8">
+        <h3>Welcome to GOMA Hotels!</h3>
+        <p>
+            This is a place where you can sleep in luxury! (Please leave us 5 star reviews or you will not enjoy your stay!!!)
+        </p>
+    </div>
+    <div class="col-md-4">
+        <h2 class="text-center">Useful Links</h2>
+        <ul>
+            <li><a href="http://www.bom.gov.au/nsw/forecasts/coffsharbour.shtml">Weather</a></li>
+            <li><a href="https://www.clarence.nsw.gov.au/Home">Grafton City Council</a></li>
+        </ul>
+    </div>
+</div>
+

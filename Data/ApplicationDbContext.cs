@@ -3,9 +3,9 @@ using Microsoft.EntityFrameworkCore;
 using System;
 using System.Collections.Generic;
 using System.Text;
-using Hotel19706779.Models;
+using Hotel.Models;
 
-namespace Hotel19706779.Data
+namespace Hotel.Data
 {
     public class ApplicationDbContext : IdentityDbContext
     {
@@ -13,8 +13,8 @@ namespace Hotel19706779.Data
             : base(options)
         {
         }
-        public DbSet<Hotel19706779.Models.Room> Room { get; set; }
-        public DbSet<Hotel19706779.Models.Customer> Customer { get; set; }
-        public DbSet<Hotel19706779.Models.Booking> Booking { get; set; }
+        public DbSet<Hotel.Models.Room> Room { get; set; }
+        public DbSet<Hotel.Models.Customer> Customer { get; set; }
+        public DbSet<Hotel.Models.Booking> Booking { get; set; }
     }
 }

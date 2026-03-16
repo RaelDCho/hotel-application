@@ -1,7 +1,7 @@
 ﻿using System;
 using Microsoft.EntityFrameworkCore.Migrations;
 
-namespace Hotel19706779.Data.Migrations
+namespace Hotel.Data.Migrations
 {
     public partial class BookingAndCustomerAndRoom : Migration
     {

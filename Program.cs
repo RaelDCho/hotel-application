@@ -9,9 +9,9 @@ using System.Threading.Tasks;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
 using Microsoft.Extensions.Logging;
-using Hotel19706779.Data;
+using Hotel.Data;
 
-namespace Hotel19706779
+namespace Hotel
 {
     public class Program
     {

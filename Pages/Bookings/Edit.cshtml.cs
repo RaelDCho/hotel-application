@@ -6,16 +6,16 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 using Microsoft.AspNetCore.Mvc.Rendering;
 using Microsoft.EntityFrameworkCore;
-using Hotel19706779.Data;
-using Hotel19706779.Models;
+using Hotel.Data;
+using Hotel.Models;
 
-namespace Hotel19706779.Pages.Bookings
+namespace Hotel.Pages.Bookings
 {
     public class EditModel : PageModel
     {
-        private readonly Hotel19706779.Data.ApplicationDbContext _context;
+        private readonly Hotel.Data.ApplicationDbContext _context;
 
-        public EditModel(Hotel19706779.Data.ApplicationDbContext context)
+        public EditModel(Hotel.Data.ApplicationDbContext context)
         {
             _context = context;
         }

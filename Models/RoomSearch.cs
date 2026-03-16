@@ -6,7 +6,7 @@ using System.Linq;
 using System.Threading.Tasks;
 
 
-namespace Hotel19706779.Models
+namespace Hotel.Models
 {
     public class RoomSearch
     {

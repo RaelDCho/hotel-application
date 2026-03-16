@@ -4,7 +4,7 @@ using System.Linq;
 using System.Threading.Tasks;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 
-namespace Hotel19706779.Areas.Identity.Pages.Account
+namespace Hotel.Areas.Identity.Pages.Account
 {
     public class AccessDeniedModel : PageModel
     {

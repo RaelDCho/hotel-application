@@ -2,7 +2,7 @@
 using Microsoft.EntityFrameworkCore.Migrations;
 using System;
 
-namespace Hotel19706779.Data.Migrations
+namespace Hotel.Data.Migrations
 {
     public partial class CreateIdentitySchema : Migration
     {

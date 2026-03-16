@@ -5,9 +5,9 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
-using Hotel19706779.Models;
+using Hotel.Models;
 
-namespace Hotel19706779.Data
+namespace Hotel.Data
 {
     public class SeedRoles
     {

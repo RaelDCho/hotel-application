@@ -5,16 +5,16 @@ using System.Threading.Tasks;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 using Microsoft.EntityFrameworkCore;
-using Hotel19706779.Data;
-using Hotel19706779.Models;
+using Hotel.Data;
+using Hotel.Models;
 
-namespace Hotel19706779.Pages.Bookings
+namespace Hotel.Pages.Bookings
 {
     public class DeleteModel : PageModel
     {
-        private readonly Hotel19706779.Data.ApplicationDbContext _context;
+        private readonly Hotel.Data.ApplicationDbContext _context;
 
-        public DeleteModel(Hotel19706779.Data.ApplicationDbContext context)
+        public DeleteModel(Hotel.Data.ApplicationDbContext context)
         {
             _context = context;
         }

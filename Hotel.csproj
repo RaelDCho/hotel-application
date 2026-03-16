@@ -2,7 +2,7 @@
 
   <PropertyGroup>
     <TargetFramework>netcoreapp3.1</TargetFramework>
-    <UserSecretsId>aspnet-Hotel19706779-58CFBB61-C874-4D4F-94D5-C37D5259276A</UserSecretsId>
+    <UserSecretsId>aspnet-Hotel-58CFBB61-C874-4D4F-94D5-C37D5259276A</UserSecretsId>
   </PropertyGroup>
 
   <ItemGroup>

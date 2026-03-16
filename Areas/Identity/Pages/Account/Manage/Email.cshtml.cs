@@ -11,7 +11,7 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 using Microsoft.AspNetCore.WebUtilities;
 
-namespace Hotel19706779.Areas.Identity.Pages.Account.Manage
+namespace Hotel.Areas.Identity.Pages.Account.Manage
 {
     public partial class EmailModel : PageModel
     {

@@ -29,7 +29,7 @@
   },
   "targets": {
     ".NETCoreApp,Version=v3.1": {
-      "Hotel19706779/1.0.0": {
+      "Hotel/1.0.0": {
         "dependencies": {
           "Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore": "3.1.16",
           "Microsoft.AspNetCore.Identity.EntityFrameworkCore": "3.1.15",
@@ -302,10 +302,10 @@
           "WindowsBase": "4.0.0.0"
         },
         "runtime": {
-          "Hotel19706779.dll": {}
+          "Hotel.dll": {}
         },
         "compile": {
-          "Hotel19706779.dll": {}
+          "Hotel.dll": {}
         }
       },
       "Microsoft.AspNetCore.Cryptography.Internal/3.1.15": {
@@ -4103,7 +4103,7 @@
     }
   },
   "libraries": {
-    "Hotel19706779/1.0.0": {
+    "Hotel/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

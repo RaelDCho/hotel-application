@@ -11,11 +11,11 @@ using System;
 using System.Reflection;
 
 [assembly: Microsoft.AspNetCore.Identity.UI.UIFrameworkAttribute("Bootstrap4")]
-[assembly: Microsoft.Extensions.Configuration.UserSecrets.UserSecretsIdAttribute("aspnet-Hotel19706779-58CFBB61-C874-4D4F-94D5-C37D5259276A")]
+[assembly: Microsoft.Extensions.Configuration.UserSecrets.UserSecretsIdAttribute("aspnet-Hotel-58CFBB61-C874-4D4F-94D5-C37D5259276A")]
 [assembly: System.Reflection.AssemblyCompanyAttribute("Hotel19706779")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a952da2e53ecc0cd84d776b41a80a3379e8df9e3")]
 [assembly: System.Reflection.AssemblyProductAttribute("Hotel19706779")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Hotel19706779")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

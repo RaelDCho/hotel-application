@@ -7,15 +7,15 @@ using Microsoft.AspNetCore.Mvc.RazorPages;
 using Microsoft.AspNetCore.Mvc.Rendering;
 using Microsoft.Data.Sqlite;
 using Microsoft.EntityFrameworkCore;
-using Hotel19706779.Models;
+using Hotel.Models;
 using System.Security.Claims;
 
-namespace Hotel19706779.Pages.Bookings
+namespace Hotel.Pages.Bookings
 {
     public class BookARoomModel : PageModel
     {
-        private readonly Hotel19706779.Data.ApplicationDbContext _context;
-        public BookARoomModel(Hotel19706779.Data.ApplicationDbContext context)
+        private readonly Hotel.Data.ApplicationDbContext _context;
+        public BookARoomModel(Hotel.Data.ApplicationDbContext context)
         {
             _context = context;
         }

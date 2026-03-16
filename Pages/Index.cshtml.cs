@@ -6,7 +6,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
 
-namespace Hotel19706779.Pages
+namespace Hotel.Pages
 {
     public class IndexModel : PageModel
     {

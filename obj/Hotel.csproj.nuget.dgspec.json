@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/Users/davidcho/Desktop/11-10-21-GroupAssignment/Assignment/Hotel19706779/hotel-application/Hotel19706779.csproj": {}
+    "/Users/davidcho/Desktop/11-10-21-GroupAssignment/Assignment/Hotel/hotel-application/Hotel.csproj": {}
   },
   "projects": {
-    "/Users/davidcho/Desktop/11-10-21-GroupAssignment/Assignment/Hotel19706779/hotel-application/Hotel19706779.csproj": {
+    "/Users/davidcho/Desktop/11-10-21-GroupAssignment/Assignment/Hotel/hotel-application/Hotel.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/davidcho/Desktop/11-10-21-GroupAssignment/Assignment/Hotel19706779/hotel-application/Hotel19706779.csproj",
-        "projectName": "Hotel19706779",
-        "projectPath": "/Users/davidcho/Desktop/11-10-21-GroupAssignment/Assignment/Hotel19706779/hotel-application/Hotel19706779.csproj",
+        "projectUniqueName": "/Users/davidcho/Desktop/11-10-21-GroupAssignment/Assignment/Hotel/hotel-application/Hotel.csproj",
+        "projectName": "Hotel",
+        "projectPath": "/Users/davidcho/Desktop/11-10-21-GroupAssignment/Assignment/Hotel/hotel-application/Hotel.csproj",
         "packagesPath": "/Users/davidcho/.nuget/packages/",
-        "outputPath": "/Users/davidcho/Desktop/11-10-21-GroupAssignment/Assignment/Hotel19706779/hotel-application/obj/",
+        "outputPath": "/Users/davidcho/Desktop/11-10-21-GroupAssignment/Assignment/Hotel/hotel-application/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/Users/davidcho/.nuget/NuGet/NuGet.Config"

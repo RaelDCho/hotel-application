@@ -4,7 +4,7 @@ using System.Linq;
 using System.Threading.Tasks;
 using Microsoft.AspNetCore.Mvc.Rendering;
 
-namespace Hotel19706779.Areas.Identity.Pages.Account.Manage
+namespace Hotel.Areas.Identity.Pages.Account.Manage
 {
     public static class ManageNavPages
     {

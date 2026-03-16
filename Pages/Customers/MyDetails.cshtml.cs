@@ -7,16 +7,16 @@ using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 using Microsoft.EntityFrameworkCore;
-using Hotel19706779.Models;
+using Hotel.Models;
 
-namespace Hotel19706779.Pages.Customers
+namespace Hotel.Pages.Customers
 {
     [Authorize(Roles = "Customers")]
     public class MyDetailsModel : PageModel
     {
-        private readonly Hotel19706779.Data.ApplicationDbContext _context;
+        private readonly Hotel.Data.ApplicationDbContext _context;
 
-        public MyDetailsModel(Hotel19706779.Data.ApplicationDbContext context)
+        public MyDetailsModel(Hotel.Data.ApplicationDbContext context)
         {
             _context = context;
         }

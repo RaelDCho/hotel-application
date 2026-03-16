@@ -1,4 +1,4 @@
-using Hotel19706779.Models;
+using Hotel.Models;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
@@ -6,16 +6,16 @@ using Microsoft.EntityFrameworkCore;
 using System.Security.Claims;
 using System.Threading.Tasks;
 
-namespace Hotel19706779.Pages.Bookings
+namespace Hotel.Pages.Bookings
 {
     public class MyBookingsModel : PageModel
     {
         [Authorize(Roles = "Customers")]
         public class MyDetailsModel : PageModel
         {
-            private readonly Hotel19706779.Data.ApplicationDbContext _context;
+            private readonly Hotel.Data.ApplicationDbContext _context;
 
-            public MyDetailsModel(Hotel19706779.Data.ApplicationDbContext context)
+            public MyDetailsModel(Hotel.Data.ApplicationDbContext context)
             {
                 _context = context;
             }

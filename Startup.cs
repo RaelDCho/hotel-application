@@ -1,4 +1,4 @@
-using Hotel19706779.Data;
+using Hotel.Data;
 using Microsoft.AspNetCore.Builder;
 using Microsoft.AspNetCore.Hosting;
 using Microsoft.AspNetCore.HttpsPolicy;
@@ -13,7 +13,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
 
-namespace Hotel19706779
+namespace Hotel
 {
     public class Startup
     {
